@@ -9,7 +9,7 @@ The goal of this classwork is to understand customer preferences and restaurants
 2.Which types of restaurants are most favored by the general public?
 3.What price range do couples prefer for dining out
 
-#ANALYSIS
-STEP1:Changing the datatype of the rate column to Float
+# ANALYSIS
+1. Correcting the data-type of the rate column
 
 
